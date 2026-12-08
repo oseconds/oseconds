@@ -36,8 +36,8 @@ jobs:
 
           # Actual development languages only.
           plugin_languages_categories: programming,markup
-          plugin_languages_aliases: Thrift:MiniMaxH3,INI:Seedance,Kotlin:Kling,Gherkin:GPTImage,Crystal:GPTImage,C:Seedream,Zig:ZImage,Fantom:FLUX,TSX:TypeScript
-          plugin_languages_ignored: Markdown,AsciiDoc,Mermaid,Batchfile,PowerShell,MiniMaxH3,Seedance,Kling,GPTImage,ZImage,FLUX,Seedream
+          plugin_languages_aliases: Thrift:MiniMaxH3,INI:Seedance,Kotlin:Kling,Scala:Kling,Wren:Wan,Haxe:HappyWan,Gherkin:GPTImage,Crystal:GPTImage,C:Seedream,Zig:ZImage,Fantom:FLUX,TSX:TypeScript
+          plugin_languages_ignored: Markdown,AsciiDoc,Mermaid,Batchfile,PowerShell,MiniMaxH3,Seedance,Kling,Wan,HappyWan,GPTImage,ZImage,FLUX,Seedream
 
           plugin_languages_skipped: metrics
           plugin_languages_analysis_timeout: 60

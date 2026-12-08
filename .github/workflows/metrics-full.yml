@@ -62,5 +62,5 @@ jobs:
           plugin_habits_languages_limit: 8
 
           plugin_wakatime: yes
-          plugin_wakatime_token: ${{ secrets.WAKATIME_API_KEY }}
+          plugin_wakatime_token: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           plugin_wakatime_sections: time,languages
