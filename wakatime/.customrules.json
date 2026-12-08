@@ -1,0 +1,386 @@
+[
+    {
+        "source": "entity",
+        "source_value": ".H3",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "MinimaxH3"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".Kling",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Kling"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".KlingO3",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Kling"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".Wan",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Wan"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".HappyWan",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "HappyWan"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".Seedance",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Seedance"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".Seedance25",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Seedance"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".GPTImage",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "GPT-Image"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".Image2",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "GPT-Image"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".GPTImage2",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "GPT-Image"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".GPTImage25",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "GPT-Image"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".Seedream",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Seedream"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".zImage",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "z-Image"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".flux",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Flux"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".af",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Affinity"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".afphoto",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Affinity"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".aep",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "After-Effects"
+            }
+        ]
+    },
+    {
+        "source": "entity",
+        "source_value": ".aepx",
+        "operation": "ends with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "After-Effects"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "model=kling4_0",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Kling"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "model=kling_o3",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Kling"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "model=wan3_0",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Wan"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "model=happy_wan",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "HappyWan"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "model=seedance",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Seedance"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "model=minimax_h3",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "MinimaxH3"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "model=ideogram",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "ideogram"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "https://higgsfield.ai/ai/",
+        "operation": "starts with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "project",
+                "destination_value": "Higgsfield"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "ai/video",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "category",
+                "destination_value": "Animating"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "ai/image",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "category",
+                "destination_value": "Designing"
+            }
+        ]
+    },
+    {
+        "source": "url",
+        "source_value": "https://www.figma.com/",
+        "operation": "starts with",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Figma"
+            },
+            {
+                "destination": "category",
+                "destination_value": "Designing"
+            }
+        ]
+    },
+    {
+        "source": "editor",
+        "source_value": "Figma",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Figma"
+            },
+            {
+                "destination": "project",
+                "destination_value": "Figma"
+            }
+        ]
+    },
+    {
+        "source": "app name",
+        "source_value": "Figma",
+        "operation": "contains",
+        "action": "change",
+        "destinations": [
+            {
+                "destination": "language",
+                "destination_value": "Figma"
+            },
+            {
+                "destination": "project",
+                "destination_value": "Figma"
+            }
+        ]
+    }
+]
