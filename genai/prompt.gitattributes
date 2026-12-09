@@ -1,0 +1,16 @@
+# Generated from genai/models.json; do not edit directly.
+*.H3 linguist-language=Thrift
+*.Seedance linguist-language=INI
+*.Seedance25 linguist-language=INI
+*.Kling linguist-language=Kotlin
+*.KlingO3 linguist-language=Scala
+*.Wan linguist-language=Wren
+*.HappyWan linguist-language=Haxe
+*.GPTImage linguist-language=Gherkin
+*.Image2 linguist-language=Gherkin
+*.GPTImage2 linguist-language=Gherkin
+*.GPTImage25 linguist-language=Gherkin
+*.GPTImage26 linguist-language=Gherkin
+*.Seedream linguist-language=C
+*.zimage linguist-language=Zig
+*.flux linguist-language=Fantom

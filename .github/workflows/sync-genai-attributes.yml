@@ -1,0 +1,28 @@
+name: Sync shared GenAI attributes
+
+on:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Read shared GenAI preset
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: oseconds/oseconds
+          ref: main
+          path: .shared-genai
+          sparse-checkout: genai
+          persist-credentials: false
+      - name: Update only the managed Git attributes block
+        run: |
+          python3 .shared-genai/genai/sync.py
+          git add -- .gitattributes
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: sync shared GenAI attributes'
+          git push

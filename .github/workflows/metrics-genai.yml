@@ -7,17 +7,29 @@ on:
   push:
     paths:
       - ".github/workflows/metrics-genai.yml"
+      - "genai/models.json"
+      - "genai/build.py"
 
 jobs:
   genai:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     permissions:
       contents: write
 
     steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Generate preset and card inputs
+        id: rules
+        run: |
+          python3 genai/build.py
+          git add -- genai/prompt.gitattributes
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: regenerate GenAI attributes preset'
+          git push
       - name: GenAI Workflows
-        uses: oseconds/metrics@master
+        uses: oseconds/metrics@7afb82516ee63639c3789b80ac66caa969c18f0c
         with:
           use_prebuilt_image: no
           token: ${{ secrets.METRICS_TOKEN }}
@@ -30,16 +42,14 @@ jobs:
           plugin_languages_indepth: yes
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
-          plugin_languages_limit: 10
+          plugin_languages_limit: "0"
           plugin_languages_other: no
           plugin_languages_threshold: "0"
 
-          # Prompt/workflow families represented through .gitattributes.
-          # Keep aliases space-free because the forked action input path truncates on spaces.
           plugin_languages_categories: programming,data
-          plugin_languages_aliases: Thrift:MiniMaxH3,INI:Seedance,Kotlin:Kling,Scala:Kling,Wren:Wan,Haxe:HappyWan,Gherkin:GPTImage,Crystal:GPTImage,C:Seedream,Zig:ZImage,Fantom:FLUX
-          plugin_languages_ignored: JavaScript,Python,Svelte,TypeScript,TSX,CSS,Batchfile,PowerShell,JSON,TSV,YAML,CSV,TOML,Dotenv,Vue,SVG,XML
-          plugin_languages_colors: minimaxh3:#84cc16,seedance:#ef4444,kling:#8b5cf6,wan:#06b6d4,happywan:#ec4899,gptimage:#a855f7,zimage:#3b82f6,flux:#f59e0b,seedream:#14b8a6
+          plugin_languages_only: ${{ steps.rules.outputs.only }}
+          plugin_languages_aliases: ${{ steps.rules.outputs.aliases }}
+          plugin_languages_colors: ${{ steps.rules.outputs.colors }}
 
           plugin_languages_skipped: metrics
           plugin_languages_analysis_timeout: 60

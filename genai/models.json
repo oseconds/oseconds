@@ -1,0 +1,11 @@
+[
+  {"name":"MiniMaxH3","color":"#84cc16","languages":{"Thrift":[".H3"]}},
+  {"name":"Seedance","color":"#ef4444","languages":{"INI":[".Seedance",".Seedance25"]}},
+  {"name":"Kling","color":"#8b5cf6","languages":{"Kotlin":[".Kling"],"Scala":[".KlingO3"]}},
+  {"name":"Wan","color":"#06b6d4","languages":{"Wren":[".Wan"]}},
+  {"name":"HappyWan","color":"#ec4899","languages":{"Haxe":[".HappyWan"]}},
+  {"name":"GPTImage","color":"#a855f7","languages":{"Gherkin":[".GPTImage",".Image2",".GPTImage2",".GPTImage25",".GPTImage26"],"Crystal":[]}},
+  {"name":"Seedream","color":"#14b8a6","languages":{"C":[".Seedream"]}},
+  {"name":"ZImage","color":"#3b82f6","languages":{"Zig":[".zimage"]}},
+  {"name":"FLUX","color":"#f59e0b","languages":{"Fantom":[".flux"]}}
+]
