@@ -9,8 +9,9 @@ for these models only; models with no detected lines are not shown.
 A change on `main` regenerates [the shared Git attributes preset](prompt.gitattributes)
 and the public GenAI card. The regular weekly card update stays enabled.
 
-Git does not fetch remote attributes on its own. For a project repository, use
-[the reusable sync workflow](../.github/workflows/sync-genai-attributes.yml) or run
+Git does not fetch remote attributes on its own. When a model's file patterns
+change, copy the current preset into the project's marked prompt block, manually
+run [the reusable sync workflow](../.github/workflows/sync-genai-attributes.yml), or run
 `python /path/to/oseconds/genai/sync.py --target /path/to/project/.gitattributes`
 with a current checkout of this repository. Commit the resulting project file so
 GitHub Linguist can see it. Remove older copies of the prompt-language patterns
@@ -22,8 +23,6 @@ Example consumer workflow:
 name: Sync GenAI prompt attributes
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "10 0 * * *"
 permissions:
   contents: write
 jobs:
@@ -31,5 +30,5 @@ jobs:
     uses: oseconds/oseconds/.github/workflows/sync-genai-attributes.yml@main
 ```
 
-The sync job commits only if the marked block changed. Everything outside the
+The sync job runs only on request and commits only if the marked block changed. Everything outside the
 block stays in the project repository's control.
