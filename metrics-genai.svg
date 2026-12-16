@@ -16,20 +16,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 293mb of code in 8043 edited files across 2338 commits</small>
+                <small>estimation from 299mb of code in 8459 edited files across 2415 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="167.7150269407304" height="8" fill="#a855f7"/>
-                    <rect mask="url(#languages-bar)" x="167.7150269407304" y="0" width="109.69866294152864" height="8" fill="#84cc16"/>
-                    <rect mask="url(#languages-bar)" x="277.41368988225906" y="0" width="95.28636998603073" height="8" fill="#3b82f6"/>
-                    <rect mask="url(#languages-bar)" x="372.70005986828977" y="0" width="52.508481341049695" height="8" fill="#ef4444"/>
-                    <rect mask="url(#languages-bar)" x="425.20854120933944" y="0" width="19.369387347834763" height="8" fill="#8b5cf6"/>
-                    <rect mask="url(#languages-bar)" x="444.5779285571742" y="0" width="12.209139892237078" height="8" fill="#f59e0b"/>
-                    <rect mask="url(#languages-bar)" x="456.78706844941127" y="0" width="2.1113550189582915" height="8" fill="#06b6d4"/>
-                    <rect mask="url(#languages-bar)" x="458.8984234683696" y="0" width="1.1015765316304131" height="8" fill="#ec4899"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="165.53476462477843" height="8" fill="#a855f7"/>
+                    <rect mask="url(#languages-bar)" x="165.53476462477843" y="0" width="108.27260193027378" height="8" fill="#84cc16"/>
+                    <rect mask="url(#languages-bar)" x="273.80736655505217" y="0" width="94.04766594445539" height="8" fill="#3b82f6"/>
+                    <rect mask="url(#languages-bar)" x="367.85503249950756" y="0" width="51.825881426039" height="8" fill="#ef4444"/>
+                    <rect mask="url(#languages-bar)" x="419.6809139255466" y="0" width="25.097498522749653" height="8" fill="#8b5cf6"/>
+                    <rect mask="url(#languages-bar)" x="444.7784124482962" y="0" width="12.050423478432146" height="8" fill="#f59e0b"/>
+                    <rect mask="url(#languages-bar)" x="456.82883592672835" y="0" width="2.0839078195784912" height="8" fill="#06b6d4"/>
+                    <rect mask="url(#languages-bar)" x="458.91274374630683" y="0" width="1.0872562536931258" height="8" fill="#ec4899"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,7 +41,7 @@
                                 GPTImage
                             </div>
                             <small>
-                                <div>36.46%</div>
+                                <div>35.99%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -52,7 +52,7 @@
                                 ZImage
                             </div>
                             <small>
-                                <div>20.71%</div>
+                                <div>20.45%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                                 Kling
                             </div>
                             <small>
-                                <div>4.21%</div>
+                                <div>5.46%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -74,7 +74,7 @@
                                 Wan
                             </div>
                             <small>
-                                <div>0.46%</div>
+                                <div>0.45%</div>
                             </small>
                         </div>
                     </section>
@@ -87,7 +87,7 @@
                                 MiniMaxH3
                             </div>
                             <small>
-                                <div>23.85%</div>
+                                <div>23.54%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -98,7 +98,7 @@
                                 Seedance
                             </div>
                             <small>
-                                <div>11.41%</div>
+                                <div>11.27%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -109,7 +109,7 @@
                                 FLUX
                             </div>
                             <small>
-                                <div>2.65%</div>
+                                <div>2.62%</div>
                             </small>
                         </div>
                         <div class="field language details">
