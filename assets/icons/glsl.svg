@@ -1,54 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
-  <style>
-    .bg { fill: #161b22; rx: 10px; }
-    
-    /* OpenGL / GLSL 셰이더 컬러 파이프라인 */
-    .gl-red-top { fill: #ff4d4d; }
-    .gl-red-left { fill: #e52e28; }
-    .gl-blue-light { fill: #00c2ff; }
-    .gl-blue-mid { fill: #0072c6; }
-    .gl-blue-dark { fill: #0d3c68; }
-    .gl-blue-deep { fill: #1a5b98; }
-
-    .gl-wire { stroke: #ffffff; stroke-width: 0.8; fill: none; opacity: 0.5; }
-    .gl-node { fill: #ffffff; }
-    .gl-text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace; font-weight: 800; font-size: 7.5px; letter-spacing: 0.6px; text-anchor: middle; }
-
-    @media (prefers-color-scheme: light) {
-      .bg { fill: #f6f8fa; }
-      .gl-text { fill: #1f2328; }
-    }
-  </style>
-
-  <!-- 배경 카드 -->
-  <rect class="bg" width="48" height="48" rx="10" />
-
-  <!-- GLSL 3D Shader Mesh (내부 32x32 Safe Zone) -->
-  <g transform="translate(8, 8)">
-    <!-- 1. 프래그먼트 셰이더 삼각 메시 (Fragment Shader Facets) -->
-    <!-- 상단 레드 파셋 (OpenGL Red Identity) -->
-    <polygon class="gl-red-left" points="16,3 16,15 5,9" />
-    <polygon class="gl-red-top" points="16,3 27,9 16,15" />
-    <!-- 우측 사이안/블루 파셋 (Color Pipeline) -->
-    <polygon class="gl-blue-light" points="16,15 27,9 27,21" />
-    <polygon class="gl-blue-mid" points="16,15 27,21 16,25" />
-    <!-- 좌측 딥 블루 파셋 (Shader Depth) -->
-    <polygon class="gl-blue-dark" points="16,15 16,25 5,21" />
-    <polygon class="gl-blue-deep" points="16,15 5,21 5,9" />
-
-    <!-- 2. 버텍스 와이어프레임 (Vertex Shader Wireframe) -->
-    <path class="gl-wire" d="M 16,3 L 27,9 L 27,21 L 16,25 L 5,21 L 5,9 Z M 16,15 L 16,3 M 16,15 L 27,9 M 16,15 L 27,21 M 16,15 L 16,25 M 16,15 L 5,21 M 16,15 L 5,9" />
-
-    <!-- 3. 버텍스 노드 포인트 (Vertex Shader Points) -->
-    <circle class="gl-node" cx="16" cy="3" r="1.1" />
-    <circle class="gl-node" cx="27" cy="9" r="1.1" />
-    <circle class="gl-node" cx="27" cy="21" r="1.1" />
-    <circle class="gl-node" cx="16" cy="25" r="1.1" />
-    <circle class="gl-node" cx="5" cy="21" r="1.1" />
-    <circle class="gl-node" cx="5" cy="9" r="1.1" />
-    <circle class="gl-node" cx="16" cy="15" r="1.4" />
-
-    <!-- 4. 하단 GLSL 텍스트 -->
-    <text class="gl-text" x="16" y="32">GLSL</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="t"><title id="t">GLSL – fragment sampling</title><style>.tile{fill:#161b22}.fg{fill:#e7edf4}.fg{fill:#e5edf4}@media(prefers-color-scheme:light){.tile{fill:#f6f8fa}.fg{fill:#28323d}.fg{fill:#2b3a46}}</style><rect class="tile" width="48" height="48" rx="10" fill="#161b22"/>
+<g><rect x="11.30" y="7.10" width="5.65" height="5.2" rx=".25" fill="rgb(55,200,87)"/><rect x="17.75" y="7.10" width="5.65" height="5.2" rx=".25" fill="rgb(102,200,84)"/><rect x="24.20" y="7.10" width="5.65" height="5.2" rx=".25" fill="rgb(150,200,80)"/><rect x="30.65" y="7.10" width="5.65" height="5.2" rx=".25" fill="rgb(198,200,76)"/><rect x="11.30" y="13.10" width="5.65" height="5.2" rx=".25" fill="rgb(55,153,87)"/><rect x="17.75" y="13.10" width="5.65" height="5.2" rx=".25" fill="rgb(102,153,84)"/><rect x="24.20" y="13.10" width="5.65" height="5.2" rx=".25" fill="rgb(150,153,80)"/><rect x="30.65" y="13.10" width="5.65" height="5.2" rx=".25" fill="rgb(198,153,76)"/><rect x="11.30" y="19.10" width="5.65" height="5.2" rx=".25" fill="rgb(55,105,87)"/><rect x="17.75" y="19.10" width="5.65" height="5.2" rx=".25" fill="rgb(102,105,84)"/><rect x="24.20" y="19.10" width="5.65" height="5.2" rx=".25" fill="rgb(150,105,80)"/><rect x="30.65" y="19.10" width="5.65" height="5.2" rx=".25" fill="rgb(198,105,76)"/><rect x="11.30" y="25.10" width="5.65" height="5.2" rx=".25" fill="rgb(55,57,87)"/><rect x="17.75" y="25.10" width="5.65" height="5.2" rx=".25" fill="rgb(102,57,84)"/><rect x="24.20" y="25.10" width="5.65" height="5.2" rx=".25" fill="rgb(150,57,80)"/><rect x="30.65" y="25.10" width="5.65" height="5.2" rx=".25" fill="rgb(198,57,76)"/></g>
+<rect x="23.65" y="12.55" width="6.75" height="6.3" rx=".3" stroke="#eaf2f5" fill="none" stroke-width="1.35"/>
+<path class="fg" d="M14.369 39.363V37.707H13.195V36.266H15.868V40.24Q15.374 40.664 14.779 40.882Q14.183 41.1 13.503 41.1Q11.818 41.1 10.9 39.929Q9.982 38.758 9.982 36.603Q9.982 34.412 10.909 33.256Q11.836 32.1 13.585 32.1Q14.108 32.1 14.613 32.248Q15.119 32.396 15.56 32.675V34.575Q15.2 34.11 14.732 33.875Q14.265 33.64 13.707 33.64Q12.731 33.64 12.248 34.375Q11.766 35.11 11.766 36.603Q11.766 38.05 12.231 38.805Q12.696 39.56 13.585 39.56Q13.852 39.56 14.05 39.511Q14.247 39.462 14.369 39.363ZM17.952 40.932V32.257H19.666V39.421H23.333V40.932ZM26.951 37.126Q25.655 36.632 25.196 36.089Q24.737 35.545 24.737 34.627Q24.737 33.448 25.492 32.774Q26.248 32.1 27.567 32.1Q28.165 32.1 28.764 32.237Q29.362 32.373 29.949 32.64V34.314Q29.397 33.924 28.827 33.721Q28.258 33.518 27.7 33.518Q27.079 33.518 26.747 33.768Q26.416 34.017 26.416 34.482Q26.416 34.842 26.657 35.078Q26.898 35.313 27.665 35.598L28.403 35.877Q29.449 36.26 29.943 36.893Q30.437 37.527 30.437 38.491Q30.437 39.804 29.661 40.452Q28.886 41.1 27.317 41.1Q26.672 41.1 26.024 40.946Q25.376 40.792 24.772 40.49V38.718Q25.458 39.206 26.1 39.444Q26.742 39.682 27.369 39.682Q28.002 39.682 28.351 39.395Q28.7 39.107 28.7 38.59Q28.7 38.201 28.467 37.907Q28.235 37.614 27.793 37.445ZM32.637 40.932V32.257H34.351V39.421H38.018V40.932Z"/>
 </svg>

@@ -1,27 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
-  <style>
-    .bg { fill: #161b22; }
-    .sd-letter { stroke: #ffffff; fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
-    .sd-accent { fill: #818cf8; }
-    .sd-subtext { fill: #94a3b8; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 700; font-size: 3.6px; letter-spacing: 0.8px; text-anchor: middle; }
-
-    @media (prefers-color-scheme: light) {
-      .bg { fill: #f6f8fa; }
-      .sd-letter { stroke: #0f172a; }
-      .sd-accent { fill: #4f46e5; }
-      .sd-subtext { fill: #64748b; }
-    }
-  </style>
-
-  <!-- 배경 카드 -->
-  <rect class="bg" width="48" height="48" rx="10" />
-
-  <!-- SD 모노그램 심볼 -->
-  <g transform="translate(8, 8)">
-    <path class="sd-letter" d="M 13.5 6 H 8.5 C 6.5 6 5 7.5 5 9.5 C 5 11.5 6.5 13 8.5 13 H 10.5 C 12.5 13 14 14.5 14 16.5 C 14 18.5 12.5 20 10.5 20 H 5.5" />
-    <path class="sd-letter" d="M 18 6 V 20 M 18 6 H 21.5 C 25.5 6 27.5 8.5 27.5 13 C 27.5 17.5 25.5 20 21.5 20 H 18" />
-    <path class="sd-accent" d="M 28.5 1 C 28.5 3.5 30.5 3.5 30.5 3.5 C 30.5 3.5 28.5 3.5 28.5 6 C 28.5 3.5 26.5 3.5 26.5 3.5 C 26.5 3.5 28.5 3.5 28.5 1 Z" />
-    <text class="sd-subtext" x="16" y="27">STABLE</text>
-    <text class="sd-subtext" x="16" y="31">DIFFUSION</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="t"><title id="t">Stable Diffusion — Grain, pixels, and continuous monogram</title><style>.tile{fill:#161b22}.fg{fill:#e9edf4}.outline{stroke:#a9b8c7}.n0{fill:#344454}.n1{fill:#586b80}.n2{fill:#9b92d4}.n3{fill:#d1c4ff}.n4{fill:#74839d}.sky{fill:#4d5277}.moon{fill:#e3d6ff}.hill{fill:#a795e4}.earth{fill:#333e50}.accent{fill:#b6a9ff}.line{stroke:#d9e1e8}@media(prefers-color-scheme:light){.tile{fill:#f6f8fa}.fg{fill:#263345}.outline{stroke:#70889b}.n0{fill:#627489}.n1{fill:#8395a9}.n2{fill:#9e89d2}.n3{fill:#e5dafa}.n4{fill:#bac2d7}.sky{fill:#b0b9d5}.moon{fill:#f7f0ff}.hill{fill:#7e63b5}.earth{fill:#596a83}.accent{fill:#6251bc}.line{stroke:#43596e}}</style><rect class="tile" width="48" height="48" rx="10" fill="#161b22"/>
+<g class="accent">
+ <rect x="10.05" y="12.1" width="2.3" height="2.3" rx=".45"/>
+ <rect x="13.05" y="12.0" width="2.55" height="2.55" rx=".5"/>
+ <rect x="16.23" y="12.2" width="2.6" height="2.55" rx=".5"/>
+ <rect x="19.5" y="11.95" width="2.55" height="2.6" rx=".5"/>
+ <rect x="6.6" y="15.5" width="2.65" height="2.6" rx=".5"/>
+ <rect x="6.65" y="18.8" width="2.85" height="2.85" rx=".55"/>
+ <rect x="10.05" y="22.15" width="2.95" height="2.95" rx=".6"/>
+ <rect x="13.45" y="22.15" width="3.0" height="2.95" rx=".6"/>
+ <rect x="7.2" y="10.3" width="1.0" height="1.15" rx=".25" opacity=".7"/>
+ <rect x="5.25" y="13.1" width="1.15" height="1.05" rx=".2" opacity=".6"/>
+</g>
+<path class="accent" d="M16.2 22.15H16.8C22.2 22.15 23.0 26.3 22.0 29.6C21.1 33.3 18.4 35.6 14.15 35.6H7.0V32.55H14.15C17.4 32.55 18.85 30.7 18.85 28.45C18.85 26.35 17.7 25.1 15.85 25.1H15.5Z"/>
+<path d="M27 13.25V34.15H31.5C37.8 34.15 40.55 29.9 40.55 23.7S37.8 13.25 31.5 13.25Z" class="line" fill="none" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/></svg>
