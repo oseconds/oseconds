@@ -1,31 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
-  <style>
-    .bg { fill: #161b22; rx: 10px; }
-    
-    /* 아두이노 공식 틸(Teal) 브랜드 컬러 */
-    .ard-teal { stroke: #00979c; fill: none; }
-
-    @media (prefers-color-scheme: light) {
-      .bg { fill: #f6f8fa; }
-      .ard-teal { stroke: #008184; }
-    }
-  </style>
-
-  <!-- 배경 카드 -->
-  <rect class="bg" width="48" height="48" rx="10" />
-
-  <!-- 아두이노 심볼 (내부 32x32 Safe Zone) -->
-  <g transform="translate(8, 8)">
-    <!-- 1. 무한대(Infinity) 루프 -->
-    <path class="ard-teal" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"
-          d="M 16,16 C 19.5,10.2 26,10.2 26,16 C 26,21.8 19.5,21.8 16,16 C 12.5,10.2 6,10.2 6,16 C 6,21.8 12.5,21.8 16,16 Z" />
-
-    <!-- 2. 축소된 플러스(+) 기호 (좌측 루프) -->
-    <path class="ard-teal" stroke-width="1.8" stroke-linecap="round"
-          d="M 9.5,16 L 12.5,16 M 11,14.5 L 11,17.5" />
-
-    <!-- 3. 축소된 마이너스(-) 기호 (우측 루프) -->
-    <path class="ard-teal" stroke-width="1.8" stroke-linecap="round"
-          d="M 19.5,16 L 22.5,16" />
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="t"><title id="t">Arduino — plain UNO board identifier</title><style>.tile{fill:#161b22}.fg{fill:#edf1f5}.board{fill:#238f90}.edge{stroke:#79bdbb}.chip{fill:#26323a}.metal{fill:#b9c7cd}.port{fill:#657a82}.gold{fill:#cdd4c6}.trace{stroke:#93d0c6}.hole{fill:#161b22}.letter{fill:#eaf3f3}.loop{stroke:#77c4bc}.loopfill{fill:#77c4bc}@media(prefers-color-scheme:light){.tile{fill:#f6f8fa}.fg{fill:#29333d}.board{fill:#2f8888}.edge{stroke:#226e70}.chip{fill:#25363a}.metal{fill:#c5d1d3}.port{fill:#52686c}.gold{fill:#d6d9ca}.trace{stroke:#a5d6cc}.hole{fill:#f6f8fa}.letter{fill:#fff}.loop{stroke:#267c79}.loopfill{fill:#267c79}}</style><rect class="tile" width="48" height="48" rx="10" fill="#161b22"/><path class="board edge" d="M10.3 9.9H36.7L39.2 12.8V17.8L41.0 19.8V33.9L37.9 37.9H10.3Q8.7 37.9 8.7 36.3V11.5Q8.7 9.9 10.3 9.9Z" stroke-width="1.05" stroke-linejoin="round"/>
+<rect class="metal" x="5.8" y="14.1" width="10" height="7.35" rx=".75"/><path class="port" d="M5.8 15.1H8V20.45H5.8Z"/>
+<rect class="chip" x="6.7" y="29.6" width="9.2" height="6.0" rx=".9"/><rect class="port" x="6.7" y="30.35" width="2.5" height="4.5" rx=".35"/>
+<rect class="chip" x="18.1" y="11.4" width="19.3" height="4.1" rx=".65"/><rect class="chip" x="17.8" y="33.05" width="20.0" height="4.1" rx=".65"/>
+<g class="gold"><path d="M20 12.5H21.7V14.4H20ZM23.4 12.5H25.1V14.4H23.4ZM26.8 12.5H28.5V14.4H26.8ZM30.2 12.5H31.9V14.4H30.2ZM33.6 12.5H35.3V14.4H33.6ZM19.7 34.15H21.4V36.05H19.7ZM23.1 34.15H24.8V36.05H23.1ZM26.5 34.15H28.2V36.05H26.5ZM29.9 34.15H31.6V36.05H29.9ZM33.3 34.15H35V36.05H33.3Z"/></g><rect class="chip" x="20.2" y="24.0" width="15.7" height="6.2" rx=".85"/>
+<path class="metal" d="M21.8 22.85H23.1V24H21.8ZM25.0 22.85H26.3V24H25.0ZM28.2 22.85H29.5V24H28.2ZM31.4 22.85H32.7V24H31.4ZM34.0 22.85H35.3V24H34.0ZM21.8 30.2H23.1V31.35H21.8ZM25.0 30.2H26.3V31.35H25.0ZM28.2 30.2H29.5V31.35H28.2ZM31.4 30.2H32.7V31.35H31.4ZM34.0 30.2H35.3V31.35H34.0Z"/><path class="letter" d="M18.85 16.446H19.982V19.624Q19.982 20.281 20.16 20.563Q20.337 20.845 20.739 20.845Q21.143 20.845 21.321 20.563Q21.499 20.281 21.499 19.624V16.446H22.63V19.624Q22.63 20.749 22.162 21.3Q21.694 21.85 20.739 21.85Q19.783 21.85 19.316 21.3Q18.85 20.749 18.85 19.624ZM23.897 16.446H25.159L26.754 20.082V16.446H27.824V21.747H26.562L24.97 18.111V21.747H23.897ZM31.096 17.341Q30.581 17.341 30.295 17.802Q30.01 18.264 30.01 19.102Q30.01 19.936 30.295 20.398Q30.581 20.859 31.096 20.859Q31.615 20.859 31.9 20.398Q32.186 19.936 32.186 19.102Q32.186 18.264 31.9 17.802Q31.615 17.341 31.096 17.341ZM31.096 16.35Q32.153 16.35 32.751 17.081Q33.35 17.813 33.35 19.102Q33.35 20.387 32.751 21.119Q32.153 21.85 31.096 21.85Q30.043 21.85 29.442 21.119Q28.842 20.387 28.842 19.102Q28.842 17.813 29.442 17.081Q30.043 16.35 31.096 16.35Z"/></svg>
