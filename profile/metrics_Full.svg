@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -109,54 +109,54 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 500mb of code in 11158 edited files across 2855 commits</small>
+                <small>estimation from 500mb of code in 11159 edited files across 2856 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="174.3207626431858" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="174.3207626431858" y="0" width="137.04581614662754" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="311.36657878981333" y="0" width="45.01447156461595" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="356.3810503544293" y="0" width="43.02500355587016" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="399.4060539102995" y="0" width="18.06269577959559" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="417.46874968989505" y="0" width="9.691714326352802" height="8" fill="#ff3e00"/>
-                    <rect mask="url(#languages-bar)" x="427.1604640162479" y="0" width="7.706050271734637" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="434.8665142879825" y="0" width="3.758306678089555" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="438.6248209660721" y="0" width="3.501159379062375" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="442.1259803451345" y="0" width="2.7555843700486577" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="444.8815647151831" y="0" width="2.747215670967891" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="447.62878038615105" y="0" width="1.98642484544369" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="449.6152052315947" y="0" width="1.4325691244620713" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="451.04777435605683" y="0" width="1.1632491722265041" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="452.2110235282833" y="0" width="0.9502277410797276" height="8" fill="#5B2063"/>
-                    <rect mask="url(#languages-bar)" x="453.161251269363" y="0" width="0.944141414475534" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="454.10539268383855" y="0" width="0.9091450365014206" height="8" fill="#D12127"/>
-                    <rect mask="url(#languages-bar)" x="455.01453772033994" y="0" width="0.789700876894121" height="8" fill="#ec915c"/>
-                    <rect mask="url(#languages-bar)" x="455.8042385972341" y="0" width="0.7455750090137173" height="8" fill="#C1F12E"/>
-                    <rect mask="url(#languages-bar)" x="456.5498136062478" y="0" width="0.6352603393127082" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="457.18507394556053" y="0" width="0.4640824035697628" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="457.6491563491303" y="0" width="0.4397370971529884" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="458.08889344628324" y="0" width="0.4351723521998432" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="458.5240657984831" y="0" width="0.3978936017491574" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="458.92195940023225" y="0" width="0.3020339577331079" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.22399335796536" y="0" width="0.22443329352963942" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="459.448426651495" y="0" width="0.207695895368107" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="459.6561225468631" y="0" width="0.10194597062024298" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.75806851748337" y="0" width="0.10118517979471879" height="8" fill="#14253c"/>
-                    <rect mask="url(#languages-bar)" x="459.85925369727806" y="0" width="0.05782010273983931" height="8" fill="#46390b"/>
-                    <rect mask="url(#languages-bar)" x="459.9170738000179" y="0" width="0.018258979812580834" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.93533277983045" y="0" width="0.017498188987056632" height="8" fill="#383838"/>
-                    <rect mask="url(#languages-bar)" x="459.9528309688175" y="0" width="0.01141186238286302" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.96424283120035" y="0" width="0.009129489906290417" height="8" fill="#df7900"/>
-                    <rect mask="url(#languages-bar)" x="459.97337232110664" y="0" width="0.007607908255242014" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.9809802293619" y="0" width="0.006086326604193611" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.98706655596607" y="0" width="0.003803954127621007" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.99087051009366" y="0" width="0.0030431633020968057" height="8" fill="#c22d40"/>
-                    <rect mask="url(#languages-bar)" x="459.99391367339575" y="0" width="0.0030431633020968057" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.9969568366979" y="0" width="0.0015215816510484028" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.99847841834895" y="0" width="0.0007607908255242014" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.99923920917445" y="0" width="0.0007607908255242014" height="8" fill="#a52a22"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="174.3184562104518" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="174.3184562104518" y="0" width="137.04400289758237" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="311.36245910803416" y="0" width="45.01387597950523" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="356.3763350875394" y="0" width="43.03052053942664" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="399.40685562696603" y="0" width="18.062456792614473" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="417.46931241958055" y="0" width="9.69158609557391" height="8" fill="#ff3e00"/>
+                    <rect mask="url(#languages-bar)" x="427.1608985151545" y="0" width="7.705948313216746" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="434.8668468283712" y="0" width="3.758256952047658" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="438.62510378041884" y="0" width="3.5011130553286076" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="442.12621683574747" y="0" width="2.7555479109952667" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="444.8817647467427" y="0" width="2.7471793226405046" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="447.6289440693832" y="0" width="1.9863985631166874" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="449.6153426324999" y="0" width="1.432550170183348" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="451.04789280268324" y="0" width="1.163233781311917" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="452.21112658399517" y="0" width="0.9502151686452479" height="8" fill="#5B2063"/>
+                    <rect mask="url(#languages-bar)" x="453.1613417526404" y="0" width="0.9441289225690573" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="454.10547067520946" y="0" width="0.9091330076309617" height="8" fill="#D12127"/>
+                    <rect mask="url(#languages-bar)" x="455.01460368284046" y="0" width="0.7896904283857225" height="8" fill="#ec915c"/>
+                    <rect mask="url(#languages-bar)" x="455.80429411122617" y="0" width="0.745565144333341" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="456.5498592555595" y="0" width="0.6352519342023876" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="457.18511118976187" y="0" width="0.4640762633095286" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="457.64918745307136" y="0" width="0.43973127900476644" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="458.08891873207614" y="0" width="0.43516659444762357" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="458.52408532652373" y="0" width="0.3978883372309565" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="458.92197366375467" y="0" width="0.3020299615309555" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.2240036252856" y="0" width="0.22443032405952612" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="459.44843394934514" y="0" width="0.20769314735000216" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="459.6561270966951" y="0" width="0.10194462177619153" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.75807171847134" y="0" width="0.10118384101666772" height="8" fill="#14253c"/>
+                    <rect mask="url(#languages-bar)" x="459.859255559488" y="0" width="0.05781933772381012" height="8" fill="#46390b"/>
+                    <rect mask="url(#languages-bar)" x="459.91707489721176" y="0" width="0.018258738228571617" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.9353336354404" y="0" width="0.0174979574690478" height="8" fill="#383838"/>
+                    <rect mask="url(#languages-bar)" x="459.95283159290943" y="0" width="0.011411711392857262" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.9642433043023" y="0" width="0.009129369114285808" height="8" fill="#df7900"/>
+                    <rect mask="url(#languages-bar)" x="459.9733726734166" y="0" width="0.007607807595238173" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.9809804810118" y="0" width="0.006086246076190539" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.987066727088" y="0" width="0.0038039037976190866" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.9908706308856" y="0" width="0.0030431230380952696" height="8" fill="#c22d40"/>
+                    <rect mask="url(#languages-bar)" x="459.9939137539237" y="0" width="0.0030431230380952696" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.99695687696186" y="0" width="0.0015215615190476348" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.9984784384809" y="0" width="0.0007607807595238174" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.9992392192404" y="0" width="0.0007607807595238174" height="8" fill="#a52a22"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -675,7 +675,7 @@
                         <path fill-rule="evenodd" d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 01-1.484.211c-.04-.282-.163-.547-.37-.847a8.695 8.695 0 00-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.75.75 0 01-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75zM6 15.25a.75.75 0 01.75-.75h2.5a.75.75 0 010 1.5h-2.5a.75.75 0 01-.75-.75zM5.75 12a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5z"/>
                     </svg>
                     Recent coding habits
-                    <small class="h-details">(computed from last 324 commits)</small>
+                    <small class="h-details">(computed from last 325 commits)</small>
                 </h2>
             </section>
             <section class="habits">
@@ -684,17 +684,17 @@
                     <div class="chart-bars">
                         <div class="entry">
                             <span class="value">9</span>
-                            <div class="bar" style="height: 14.0625px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 13.636363636363635px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             00
                         </div>
                         <div class="entry">
                             <span class="value">9</span>
-                            <div class="bar" style="height: 14.0625px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 13.636363636363635px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             01
                         </div>
                         <div class="entry">
                             <span class="value">2</span>
-                            <div class="bar" style="height: 3.125px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 3.0303030303030303px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             02
                         </div>
                         <div class="entry">
@@ -729,77 +729,77 @@
                         </div>
                         <div class="entry">
                             <span class="value">13</span>
-                            <div class="bar" style="height: 20.3125px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 19.696969696969695px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             09
                         </div>
                         <div class="entry">
                             <span class="value">19</span>
-                            <div class="bar" style="height: 29.6875px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <div class="bar" style="height: 28.78787878787879px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             10
                         </div>
                         <div class="entry">
                             <span class="value">31</span>
-                            <div class="bar" style="height: 48.4375px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                            <div class="bar" style="height: 46.96969696969697px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             11
                         </div>
                         <div class="entry">
                             <span class="value">22</span>
-                            <div class="bar" style="height: 34.375px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <div class="bar" style="height: 33.33333333333333px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             12
                         </div>
                         <div class="entry">
-                            <span class="value">32</span>
+                            <span class="value">33</span>
                             <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             13
                         </div>
                         <div class="entry">
                             <span class="value">28</span>
-                            <div class="bar" style="height: 43.75px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                            <div class="bar" style="height: 42.42424242424242px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             14
                         </div>
                         <div class="entry">
                             <span class="value">19</span>
-                            <div class="bar" style="height: 29.6875px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <div class="bar" style="height: 28.78787878787879px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             15
                         </div>
                         <div class="entry">
                             <span class="value">20</span>
-                            <div class="bar" style="height: 31.25px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <div class="bar" style="height: 30.303030303030305px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             16
                         </div>
                         <div class="entry">
                             <span class="value">22</span>
-                            <div class="bar" style="height: 34.375px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <div class="bar" style="height: 33.33333333333333px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             17
                         </div>
                         <div class="entry">
                             <span class="value">15</span>
-                            <div class="bar" style="height: 23.4375px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 22.727272727272727px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             18
                         </div>
                         <div class="entry">
                             <span class="value">29</span>
-                            <div class="bar" style="height: 45.3125px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                            <div class="bar" style="height: 43.93939393939394px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             19
                         </div>
                         <div class="entry">
                             <span class="value">24</span>
-                            <div class="bar" style="height: 37.5px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <div class="bar" style="height: 36.36363636363637px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             20
                         </div>
                         <div class="entry">
                             <span class="value">18</span>
-                            <div class="bar" style="height: 28.125px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <div class="bar" style="height: 27.27272727272727px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             21
                         </div>
                         <div class="entry">
                             <span class="value">4</span>
-                            <div class="bar" style="height: 6.25px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 6.0606060606060606px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             22
                         </div>
                         <div class="entry">
                             <span class="value">8</span>
-                            <div class="bar" style="height: 12.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 12.121212121212121px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             23
                         </div>
                     </div>
@@ -834,8 +834,8 @@
                                 Thu
                             </div>
                             <div class="entry">
-                                <span class="value">28</span>
-                                <div class="bar" style="height: 13.084112149532709px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <span class="value">29</span>
+                                <div class="bar" style="height: 13.551401869158877px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                                 Fri
                             </div>
                             <div class="entry">
@@ -850,37 +850,37 @@
                         <div class="chart-bars horizontal">
                             <div class="entry">
                                 <span class="name">JavaScript</span>
-                                <div class="bar" style="width: 19.888972553758755%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <div class="bar" style="width: 19.91085752829987%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">25%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">Python</span>
-                                <div class="bar" style="width: 5.922257091885533%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <div class="bar" style="width: 5.910982325697486%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">7%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">HTML</span>
-                                <div class="bar" style="width: 4.999802320817988%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <div class="bar" style="width: 5.005303889398565%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">6%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">Svelte</span>
-                                <div class="bar" style="width: 3.662115666918692%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <div class="bar" style="width: 3.6661453023320094%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">5%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">TypeScript</span>
-                                <div class="bar" style="width: 1.5321360027620998%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <div class="bar" style="width: 1.5338218996742374%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">2%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">CSS</span>
-                                <div class="bar" style="width: 0.11640792586631452%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <div class="bar" style="width: 0.11653601616796698%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">0%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">Shell</span>
-                                <div class="bar" style="width: 0.11109183685427645%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <div class="bar" style="width: 0.11121407755900414%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">0%</span>
                             </div>
                         </div>
